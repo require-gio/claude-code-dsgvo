@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://0.0.0.0:4000",
+    "ANTHROPIC_AUTH_TOKEN": "sk-1234567890"
+  }
+}

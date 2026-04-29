@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_AUTH_TOKEN": "ollama",
+    "ANTHROPIC_BASE_URL": "http://connect02.trooper.ai:37036",
+    "ANTHROPIC_MODEL": "qwen3.6:27b"
+  }
+}

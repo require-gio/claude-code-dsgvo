@@ -1,6 +1,8 @@
 # Claude Code DSGVO‑konform nutzen
 
-Begleit‑Repository zum YouTube‑Video **„Claude Code DSGVO konform nutzen: nur SO!"**.
+[![Claude Code DSGVO konform nutzen: nur SO!](https://img.youtube.com/vi/6PCskbOpuqk/maxresdefault.jpg)](https://www.youtube.com/watch?v=6PCskbOpuqk)
+
+Begleit‑Repository zum YouTube‑Video **[„Claude Code DSGVO konform nutzen: nur SO!"](https://www.youtube.com/watch?v=6PCskbOpuqk)**.
 
 Dieses Repo zeigt an einem winzigen Beispiel ([app.py](app.py) – eine fehlerhafte Flask‑Fakultäts‑App), wie du **Claude Code** nutzen kannst, ohne dass dein Code an Anthropic in den USA wandert. Du bekommst **vier vorbereitete Konfigurationen**, zwischen denen du per Skript umschalten kannst:
 
